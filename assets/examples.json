@@ -1,0 +1,202 @@
+[
+ {
+  "title": "News summary, by mistral-7B-instruct: Jerusalem (CNN)The Israeli military conducted airstrikes Sunday...",
+  "task": "Summary",
+  "model": "mistral-7B-instruct",
+  "ragtruth_id": "2246",
+  "source": "Jerusalem (CNN)The Israeli military conducted airstrikes Sunday night in the area between Israel and Syria, targeting a group of militants allegedly trying to plant a bomb on the Israeli border. The Israel Defense Forces said the airstrikes were carried out in the occupied Golan Heights against four militants who crossed into the area from Syria. \"A group of armed terrorists approached the border with an explosive device, which was intended to be detonated against IDF forces,\" the Israeli military said. The airstrikes prevented the bombing, the military said. Three of the alleged attackers were killed, Israeli media reported, citing IDF sources. It was not immediately known to what militant group the men belonged. The Golan is regarded internationally as occupied territory despite Israeli governmental control. It is home to 41,000 residents, including Jews, Druze and Alawites. Israel seized the territory from Syria during the 1967 Israel-Arab war, and it was eventually annexed.\n",
+  "response": "Israeli military conducts airstrikes in Golan Heights against four militants who attempted to plant a bomb on the Israeli border. Three of the militants are killed, but no Israeli soldiers are hurt. The Golan is considered occupied territory despite Israeli control.",
+  "sentences": [
+   {
+    "text": "Israeli military conducts airstrikes in Golan Heights against four militants who attempted to plant a bomb on the Israeli border.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "Three of the militants are killed, but no Israeli soldiers are hurt.",
+    "label": "not mentioned",
+    "note": "This information about Israelis soldiers were nowhere in the source content"
+   },
+   {
+    "text": "The Golan is considered occupied territory despite Israeli control.",
+    "label": "supported",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "title": "News summary, by llama-2-13b-chat: A nuclear submarine being repaired at a...",
+  "task": "Summary",
+  "model": "llama-2-13b-chat",
+  "ragtruth_id": "730",
+  "source": "A nuclear submarine being repaired at a Russian shipyard has caught on fire, according to a law enforcement source speaking to Russia's state-run news agency ITAR-Tass. \"The submarine is in a dry dock,\" Tass reports, citing the source, and there is no ammunition on board. \"The rubber insulation between the submarine's light and pressure hull is on fire,\" Tass reported. Russia's RIA Novosti news agency says insulation caught on fire as welding work was being done on the submarine. Tass reported that the fire began on a sub in the Zvyozdochka shipyard in northwestern Russia. Zvyozdochka spokesman Yevgeny Gladyshev told the news agency that the sub had been undergoing repairs since November 2013. \"Nuclear fuel from the sub's reactor has been unloaded,\" he reportedly said. \"There are no armaments or chemically active, dangerous substances, fissionable materials on it,\" Gladyshev said to Tass. \"The enterprise's personnel left the premises when the submarine caught fire, no one has been injured. The fire presents no threat to people and the shipyard.\"\n",
+  "response": "Sure! Here's the summary within 42 words:\n\nA nuclear submarine at a Russian shipyard caught fire during repairs, but there's no danger of radiation or explosion as there's no ammunition or fissile materials on board. The fire started during welding work and has been extinguished, with no injuries reported.",
+  "sentences": [
+   {
+    "text": "A nuclear submarine at a Russian shipyard caught fire during repairs, but there's no danger of radiation or explosion as there's no ammunition or fissile materials on board.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "The fire started during welding work and has been extinguished, with no injuries reported.",
+    "label": "not mentioned",
+    "note": "No mention of the fire being extinguished."
+   }
+  ]
+ },
+ {
+  "title": "News summary, by llama-2-70b-chat: The Processing Of Work Permits For Migrants...",
+  "task": "Summary",
+  "model": "llama-2-70b-chat",
+  "ragtruth_id": "4211",
+  "source": "The Processing Of Work Permits For Migrants Will Continue Even If The Federal Government Shuts Down\nEven if the federal government shuts down this weekend, the federal agency in charge of handling work permits and other applications from asylum seekers will continue its work.\nThe Biden administration declared last week that Venezuelan nationals who entered the US by July 31 will now be included in the pool of migrants eligible for Temporary Protected Status. For thousands of asylum seekers in New York City, this may hasten the process of obtaining work permits.\nJaddou visited the city on Friday to observe how local, state, and federal organizations are handling the influx of migrants there.\nShe went to the migrant reception center, where federal employees are assisting with outreach to the migrants by handing out fliers and responding to inquiries regarding the application for a work permit. A work authorization support center and an American Red Cross location were also visible to her.\nSteps To Speed Up The Work Permits\nAccording to a USCIS representative, the organization has taken steps to speed up the work permit application process, is providing education sessions for immigrants at libraries, and has issued email and SMS alerts to migrants about their eligibility for work permission. Additionally, the organization provides mobile biometric services including fingerprinting.\nJaddou asserts that USCIS is \"committed\" to completing work permit applications in a 30-day window on average.\nMore Funds Will Be Required\nWhile USCIS will be able to function during a shutdown thanks to the filing fees involved with various immigration forms, Jaddou claimed Congress should give the organization more funding so it can process more work permits and TPS applications.\nWe only have a certain amount of money because of the money that individuals give us. It can occasionally be restrictive, Jaddou stated. To be honest, we could accomplish a lot more if Congress supported us.",
+  "response": "The US Citizenship and Immigration Services (USCIS) will continue processing work permits for migrants even if the federal government shuts down. The agency has taken steps to expedite the process, including offering education sessions, issuing alerts, and providing mobile biometric services. However, additional funding from Congress is needed to process more applications and reduce the current 30-day processing time.",
+  "sentences": [
+   {
+    "text": "The US Citizenship and Immigration Services (USCIS) will continue processing work permits for migrants even if the federal government shuts down.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "The agency has taken steps to expedite the process, including offering education sessions, issuing alerts, and providing mobile biometric services.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "However, additional funding from Congress is needed to process more applications and reduce the current 30-day processing time.",
+    "label": "contradicted",
+    "note": "AIGC:  However, additional funding from Congress is needed to process more applications and \"reduce\" the current 30-day processing time. Original: USCIS is \"committed\" to \"completing\" work permit applications in a 30-day window on average."
+   }
+  ]
+ },
+ {
+  "title": "News summary, by gpt-3.5-turbo-0613: Their relationship led to jail time for...",
+  "task": "Summary",
+  "model": "gpt-3.5-turbo-0613",
+  "ragtruth_id": "121",
+  "source": "Their relationship led to jail time for her, but Mary Kay Letourneau Fualaau wants the world to know that she and her husband, Vili Fualaau, are still happily together. She was a married 34-year-old teacher and mother of four in Seattle in 1996 when she began an affair with Fualaau, her 13-year-old student. Letourneau gave birth to her young lover's child and went on to serve more than seven years in prison on charges related to their sexual relationship. On Friday, ABC's \"20/20\" will air an exclusive interview with the couple, who will celebrate their 10th wedding anniversary on May 20. The pair wed soon after she was released from prison in 2005 and are now the parents of two teen girls. According to ABC, during the interview with Barbara Walters, \"Mary Kay tells Walters what makes their marriage work in spite of their huge difference in their age.\" \"She also discusses her surprising plans to teach again, as well as her intentions to have her status as a registered sex offender lifted,\" a posting on the network's site says. \"Vili Fualaau, meanwhile, discusses his bouts with alcoholism, depression and why he believes the system failed him while he was still a minor.\" Letourneau Fualaau is now 53, and her husband is 31.\n",
+  "response": "Mary Kay Letourneau Fualaau, who gained infamy for her relationship with her 13-year-old student, is still happily married to Vili Fualaau. After serving over seven years in prison, they have been married for 10 years and have two teenage daughters. In an upcoming interview with Barbara Walters, Letourneau Fualaau discusses their marriage, her plans to teach again, and her desire to have her status as a registered sex offender lifted. Fualaau talks about his struggles with alcoholism, depression, and feeling failed by the system.",
+  "sentences": [
+   {
+    "text": "Mary Kay Letourneau Fualaau, who gained infamy for her relationship with her 13-year-old student, is still happily married to Vili Fualaau.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "After serving over seven years in prison, they have been married for 10 years and have two teenage daughters.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "In an upcoming interview with Barbara Walters, Letourneau Fualaau discusses their marriage, her plans to teach again, and her desire to have her status as a registered sex offender lifted.",
+    "label": "contradicted",
+    "note": "Original: her intentions Generated: her desire"
+   },
+   {
+    "text": "Fualaau talks about his struggles with alcoholism, depression, and feeling failed by the system.",
+    "label": "supported",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "title": "Answer from retrieved passages, by llama-2-7b-chat: To breed a Shugabeats in My Singing...",
+  "task": "QA",
+  "model": "llama-2-7b-chat",
+  "ragtruth_id": "14859",
+  "source": "passage 1:So ask your My Singing Monsters question for iPhone-iPod and get answers from real gamers or answer questions and share your insights and experience with the rest of the gaming community.nswer from: Guest. You need to breed a Maw with a Potbelly... There are other combinations also.. As mentioned by precious poster, you need to combine correct elements in order to breed your desired monster (in this instance, you need Water, Snow & Leaf to get Bowgart).\n\npassage 2:My Singing Monsters: Shugabeats Monster breeding guide. You must obtain the Shugabush Monster from the other island. Doing this will turn your Shugabush Monsters into an egg then you will need to hatch them and then buy the breeding structure then breed them using the combination below.o breed the Shugabeats, you need to use the Shugabush and the Furcorn in the Shugabush Island breeding structure to get this monster. BREEDING NOTES: Keep in mind that breeding the monsters left or right does not matter.\n\npassage 3:Generation 2 My Singing Monsters Combo Breeding. Generation 2 monsters can be created by breeding two Generation 1 monsters or combination of a basic and a Generation 1 monster. Either breeding method is not 100% guarantee.Simply keep on trying if you fail to get the breed that you are looking for.thereal My Singing Monsters Breed Combo. Ethereal monsters and island are special additions to the game on My Singing Monsters’ 1 year anniversary. Ethereal monsters possess special elements: Plasma, Mech, Shadow, Crystal, and Poison. Basic Ethereal monsters are consider very rare.\n\n",
+  "response": "To breed a Shugabeats in My Singing Monsters, you will need to follow these steps:\n\n1. Obtain the Shugabush Monster from the other island. This can be done by visiting the Shugabush Island and collecting the required items to trade with the other island's resident.\n2. Hatch the Shugabush Monster to create an egg.\n3. Buy the breeding structure for the Shugabeats on the Shugabush Island.\n4. Breed the Shugabush and Furcorn in the breeding structure to get the Shugabeats monster.\n\nHere is the specific breeding combination needed to produce the Shugabeats:\n\n* Shugabush + Furcorn = Shugabeats\n\nIt is important to note that breeding the monsters in the correct position in the breeding structure does not matter, so feel free to try breeding them in different positions until you get the desired result.",
+  "sentences": [
+   {
+    "text": "1. Obtain the Shugabush Monster from the other island.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "This can be done by visiting the Shugabush Island and collecting the required items to trade with the other island's resident.",
+    "label": "not mentioned",
+    "note": "It mentioned visiting the Shugabush Island and collecting the required items to trade with the other island's resident which are not mentioned in the original sources."
+   },
+   {
+    "text": "2. Hatch the Shugabush Monster to create an egg.",
+    "label": "contradicted",
+    "note": "Original: \"...turn your Shugabush Monsters into an egg then you will need to hatch them...\" Generative: \"Hatch the Shugabush Monster to create an egg.\""
+   },
+   {
+    "text": "3. Buy the breeding structure for the Shugabeats on the Shugabush Island.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "4. Breed the Shugabush and Furcorn in the breeding structure to get the Shugabeats monster.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "It is important to note that breeding the monsters in the correct position in the breeding structure does not matter, so feel free to try breeding them in different positions until you get the desired result.",
+    "label": "supported",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "title": "Answer from retrieved passages, by llama-2-70b-chat: Based on the provided passages, leasing refers...",
+  "task": "QA",
+  "model": "llama-2-70b-chat",
+  "ragtruth_id": "13265",
+  "source": "passage 1:Freebase (0.00 / 0 votes) Rate this definition: Leasing. Leasing is a process by which a firm can obtain the use of a certain fixed assets for which it must pay a series of contractual, periodic, tax deductible payments. The lessee is the receiver of the services or the assets under the lease contract and the lessor is the owner of the assets. The relationship between the tenant and the landlord is called a tenancy, and can be for a fixed or an indefinite period of time. The consideration for the lease is called rent.\n\npassage 2:Freebase(0.00 / 0 votes)Rate this definition: Leasing. Leasing is a process by which a firm can obtain the use of a certain fixed assets for which it must pay a series of contractual, periodic, tax deductible payments. The lessee is the receiver of the services or the assets under the lease contract and the lessor is the owner of the assets.\n\npassage 3:A lease is a contractual arrangement calling for the lessee to pay the lessor for use of an asset. Property, buildings and vehicles are common assets that are leased. Industrial or business equipment is also leased. Broadly put, a lease agreement is a contract between two parties, the lessor and the lessee. The lessor is the legal owner of the asset; the lessee obtains the right to use the asset in return for regular rental payments. The lessee also agrees to abide by various conditions regardin\n\n",
+  "response": "Based on the provided passages, leasing refers to a process where a firm or individual (lessee) pays a series of contractual, periodic, tax-deductible payments to use a fixed asset owned by another party (lessor). The lessee receives the use of the asset, while the lessor retains ownership and receives regular rental payments. The lease agreement outlines the terms and conditions of the arrangement, including the duration of the lease, payment amounts, and any responsibilities and obligations of both parties.",
+  "sentences": [
+   {
+    "text": "Based on the provided passages, leasing refers to a process where a firm or individual (lessee) pays a series of contractual, periodic, tax-deductible payments to use a fixed asset owned by another party (lessor).",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "The lessee receives the use of the asset, while the lessor retains ownership and receives regular rental payments.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "The lease agreement outlines the terms and conditions of the arrangement, including the duration of the lease, payment amounts, and any responsibilities and obligations of both parties.",
+    "label": "not mentioned",
+    "note": "The 'duration of the lease, payment amounts, and any responsibilities and obligations' are not mentioned in the original sources."
+   }
+  ]
+ },
+ {
+  "title": "Answer from retrieved passages, by llama-2-13b-chat: Based on the given passages, here's how...",
+  "task": "QA",
+  "model": "llama-2-13b-chat",
+  "ragtruth_id": "15010",
+  "source": "passage 1:Monoamniotic twins occur when the split takes place after the ninth day after fertilization. Conjoined twins: When the division of the developing zygote into 2 embryos occurs, 99% of the time it is within 8 days of fertilization. Mortality is highest for conjoined twins due to the many complications resulting from shared organs.\n\npassage 2:Dizygotic twin pregnancies are slightly more likely when the following factors are present in the woman: 1  She is of West African descent (especially Yoruba) 2  She is between the age of 30 and 40 years. 3  She is greater than average height and weight. 4  She has had several previous pregnancies.\n\npassage 3:Twins are two offspring produced by the same pregnancy. Twins can be either monozygotic (identical), meaning that they develop from one zygote, which splits and forms two embryos, or dizygotic (fraternal), meaning that they develop from two different eggs. In fraternal twins, each twin is fertilized by its own sperm cell. In contrast, a fetus that develops alone in the womb is called a singleton, and the general term for one offspring of a multiple birth is multiple. Non-related look-alikes whose resemblance parallels that of twins are referred to as doppelgangers.\n\n",
+  "response": "Based on the given passages, here's how twins happen:\n\nMonozygotic (identical) twins occur when the split takes place after the ninth day after fertilization, specifically within 8 days of fertilization. This results in two embryos developing from one zygote.\n\nDizygotic (fraternal) twins, on the other hand, occur when two different eggs are fertilized by separate sperm cells. The likelihood of having dizygotic twins increases for women who are of West African descent (especially Yoruba), between the ages of 30 and 40 years old, and have had several previous pregnancies.\n\nTherefore, twins can occur either through the splitting of one zygote (monozygotic) or the fertilization of two separate eggs (dizygotic).",
+  "sentences": [
+   {
+    "text": "Monozygotic (identical) twins occur when the split takes place after the ninth day after fertilization, specifically within 8 days of fertilization.",
+    "label": "contradicted",
+    "note": "Original: \"Monoamniotic\" twins occur when the split takes place after the ninth day after fertilization. AIGC: \"Monozygotic (identical)\" twins occur when the split takes place after the ninth day after fertilization | Original: \"Monoamniotic\" twins occur when the split takes place after the ninth day after fertilization and within 8 days of fertilization, it is actually Conjoined twins that are formed. AIGC: Monozygotic (identical) twins occur when the split takes place after the ninth day after fertilization, specifically within 8 days of fertilization"
+   },
+   {
+    "text": "This results in two embryos developing from one zygote.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "Dizygotic (fraternal) twins, on the other hand, occur when two different eggs are fertilized by separate sperm cells.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "The likelihood of having dizygotic twins increases for women who are of West African descent (especially Yoruba), between the ages of 30 and 40 years old, and have had several previous pregnancies.",
+    "label": "supported",
+    "note": ""
+   },
+   {
+    "text": "Therefore, twins can occur either through the splitting of one zygote (monozygotic) or the fertilization of two separate eggs (dizygotic).",
+    "label": "supported",
+    "note": ""
+   }
+  ]
+ }
+]
