@@ -10,30 +10,6 @@ The Transformer runs on **NumPy, on your computer**. Its building blocks are the
 
 ![Checking an AI summary against its source](assets/screenshots/check.png)
 
-## How well does it work?
-
-Measured on the **held-out test split of [RAGTruth](https://github.com/ParticleMedia/RAGTruth)**, a corpus of real LLM output (GPT-3.5, GPT-4, Llama-2 7B/13B/70B, Mistral-7B) in which human annotators marked every hallucinated span. The checker's settings (model, passage size, both thresholds) were chosen on a sample of the *training* split, so the test split was never looked at before this run. Every number below is in [`results/results.json`](results/results.json).
-
-The task is hard because hallucinations are rare: only 5.5% of summary sentences and 6.9% of answer sentences are hallucinated. The baseline is a keyword-overlap score (the share of a sentence's content words that appear in the source), tuned on the same data.
-
-| Test split, sentence level | News summaries (CNN/DM) | Answers from web passages (MS MARCO) |
-|---|---|---|
-| Sentences (hallucinated) | 4,706 (259) | 4,949 (339) |
-| **AUROC, checker** | **0.731** | 0.793 |
-| AUROC, keyword overlap | 0.707 | **0.811** |
-| Recall of hallucinated sentences, checker | 59% | 57% |
-| Precision of the flags, checker | 11% | 18% |
-| Share of sentences flagged, checker | 28% | 21% |
-
-What that means in practice:
-
-- **As a triage tool it helps.** Reading only the 28% of summary sentences the checker flags finds 59% of the hallucinated ones. At the response level it flags 87% of the summaries and answers that contain a hallucination.
-- **It is not a judge.** Most flags are false alarms (precision 11 to 18%), so a flag means "check this sentence", not "this is wrong".
-- **The Transformer beats keyword matching on summaries, not on answers.** Summaries paraphrase, and the NLI model handles paraphrase better than word overlap. The QA answers copy phrases from the passages, and their typical hallucination is an added detail with new words, which word overlap catches just as well. I report this as it came out.
-- **Telling "contradicted" from "not mentioned" is weak.** Of the 110 truly contradicted summary sentences, only 21 were labelled contradicted. Take the type as a hint and the flag as the signal.
-- **Stronger LLMs hallucinate less, and their slips are harder to catch.** The checker finds 25% of GPT-4's few hallucinated summary sentences and 67% of Mistral-7B's.
-- **The NumPy engine gives the same answers as PyTorch.** Across 53 claims the largest difference in any probability was 2e-6.
-
 ## Using the app
 
 **1. Check a text.** Paste a source and an AI-written text, or pick one of seven examples from RAGTruth's test split (four news summaries, three answers, written by six different LLMs). Press *Check claims*.
@@ -95,11 +71,6 @@ AI text ──> sentences (claims) ────┼──> retrieve the 8 passage
                                         contradicted   else if best contradiction >= 0.55
                                         not mentioned  otherwise
 ```
-
-- **The model** is a cross-encoder trained for natural language inference (NLI): given a premise and a hypothesis, it says whether the premise entails, contradicts or says nothing about the hypothesis. Here the premise is a passage of the source and the hypothesis is one sentence of the AI text.
-- **Why passages and not the whole source.** NLI models are trained on short premises. Given a whole article, the entailment score collapsed to almost zero even for sentences copied from it. Passages of three sentences keep the premise in the range the model knows, and three beat two and four on the tuning data.
-- **Thresholds.** The support threshold maximises F1 for "flag this sentence" on the tuning data. It is low (0.126) because the model is cautious on long, real-world premises. The contradiction threshold is the most conservative one within 0.02 of the best balanced accuracy for telling contradicted from not mentioned. `evaluate.py --tune` also compared a second public checkpoint (`nli-MiniLM2-L6-H768`); DistilRoBERTa scored slightly higher.
-- **The Transformer is written in NumPy** in the shape of the course lab, with the lab's function names, and loads the checkpoint's weights from its safetensors file with a NumPy-only reader. A pretrained model differs from the lab's encoder in four places, each documented in [`transformer.py`](hallucination_checker/transformer.py): learned position vectors instead of sinusoids, a LayerNorm on the embeddings with no sqrt(d) scaling, GELU instead of ReLU in the feed-forward block, and a classification head on top. `tests/test_parity.py` checks every layer's attention and hidden states against Hugging Face's implementation.
 
 ## Limitations
 
