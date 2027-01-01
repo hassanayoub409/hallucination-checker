@@ -1,0 +1,5 @@
+# Evaluation, parity test and tests (on top of requirements.txt)
+-r requirements.txt
+torch>=2.2          # reference model for the parity test, and 5x faster scoring in evaluate.py
+transformers>=4.40,<5
+pytest

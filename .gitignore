@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Model weights are downloaded on first run (330 MB each, over GitHub's file limit)
+models/*
+!models/README.md
+
+# RAGTruth is downloaded by evaluate.py
+data/raw/
+
+# Cached scores and logs from evaluate.py
+results/cache/
+*.log
+
+# The zip the Colab notebook downloads
+*.zip
