@@ -1,0 +1,83 @@
+{
+  "checker": {
+    "model": "cross-encoder/nli-distilroberta-base",
+    "window_sentences": 3,
+    "top_windows": 8,
+    "support_threshold": 0.126,
+    "contradiction_threshold": 0.55
+  },
+  "overlap_baseline_threshold": 0.556,
+  "dev_split_balanced_accuracy": {
+    "0.05": 0.5747,
+    "0.1": 0.553,
+    "0.15": 0.5358,
+    "0.2": 0.5455,
+    "0.25": 0.5681,
+    "0.3": 0.5593,
+    "0.35": 0.5421,
+    "0.4": 0.5377,
+    "0.45": 0.5603,
+    "0.5": 0.5559,
+    "0.55": 0.5643,
+    "0.6": 0.5515,
+    "0.65": 0.5443,
+    "0.7": 0.5527,
+    "0.75": 0.554,
+    "0.8": 0.4969,
+    "0.85": 0.4796,
+    "0.9": 0.4922,
+    "0.95": 0.506
+  },
+  "dev_split_auroc": 0.5685,
+  "dev": {
+    "sources_per_task": 50,
+    "responses": {
+      "Summary": 300,
+      "QA": 300
+    },
+    "sentences": 3466,
+    "labels": {
+      "supported": 3130,
+      "contradicted": 84,
+      "not mentioned": 252
+    },
+    "candidates": [
+      {
+        "model": "cross-encoder/nli-distilroberta-base",
+        "window_sentences": 3,
+        "dev_auroc": {
+          "Summary": 0.768,
+          "QA": 0.7658
+        },
+        "mean": 0.7669
+      },
+      {
+        "model": "cross-encoder/nli-MiniLM2-L6-H768",
+        "window_sentences": 3,
+        "dev_auroc": {
+          "Summary": 0.7662,
+          "QA": 0.7584
+        },
+        "mean": 0.7623
+      },
+      {
+        "model": "cross-encoder/nli-distilroberta-base",
+        "window_sentences": 2,
+        "dev_auroc": {
+          "Summary": 0.7599,
+          "QA": 0.7642
+        },
+        "mean": 0.7621
+      },
+      {
+        "model": "cross-encoder/nli-distilroberta-base",
+        "window_sentences": 4,
+        "dev_auroc": {
+          "Summary": 0.7693,
+          "QA": 0.755
+        },
+        "mean": 0.7621
+      }
+    ]
+  }
+}
